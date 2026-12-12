@@ -1,26 +1,29 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+/* 無印北歐調：米白紙感底色、原木棕點綴、低彩度灰 */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-paper: #f6f3ee;
+  --color-card: #fdfcfa;
+  --color-ink: #3b3733;
+  --color-muted: #8f877e;
+  --color-line: #e4ded5;
+  --color-wood: #9c7b5b;
+  --color-wood-dark: #7f6247;
+  --color-sage: #7d8c76;
+  --color-clay: #b4705a;
+  --font-sans: var(--font-noto-sans-tc), ui-sans-serif, system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  letter-spacing: 0.02em;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
